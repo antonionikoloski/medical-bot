@@ -1,0 +1,30 @@
+# Virtual environment
+medical_bot/
+
+# FAISS vector store (binary, regeneratable)
+vectorstore/
+
+# PDF data files (often large)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment variables
+.env
+*.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
